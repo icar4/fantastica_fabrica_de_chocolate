@@ -29,4 +29,4 @@ if (xp >=0 && xp <=1000 ){
          nivel = " Radiante"
 }
 
-console.log(hero + nome + nivel)
+console.log(hero + nome + "esta na patente" + nivel)
